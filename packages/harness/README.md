@@ -1,0 +1,10 @@
+# i18n Ally Matrix & Locale Sync · GlotGrid (`dsh-glotgrid`)
+
+Local-first i18n ally matrix, hardcoded UI string scanner & 6-gate locale sync for DeepSeek Harness (`dsh`).
+
+- Supports JSON, YAML, VS Code `package.nls*.json`, DSH `locale/*.json`, Flutter `.arb`, Apple `.xcstrings`, and Android `strings.xml`
+- 6 deterministic release checks (`MISSING_KEY`, `ORPHAN_KEY`, `PLACEHOLDER_MISMATCH`, `LENGTH_BUDGET_OVERFLOW`, `GLOSSARY_VIOLATION`, `STALE_TRANSLATION`)
+- `<1,500`-token glossary-locked translation batches with safe round-trip writeback
+- 7-day full free trial, then one-time Pro purchase (¥39.9 / $19.9)
+
+Homepage: https://zhiyuanv.com/glotgrid.html

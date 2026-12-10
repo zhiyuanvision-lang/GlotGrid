@@ -1,0 +1,18 @@
+{
+  "displayName": "多语言国际化矩阵与漏翻巡检 · GlotGrid",
+  "description": "100% 本机多语言国际化矩阵与漏翻巡检工具：支持 JSON、YAML、ARB、XCStrings、XML 多格式解析、硬编码扫描、6 项发布门禁与术语锁定批同步，零云端成本。",
+  "glotgrid.openStudio.title": "GlotGrid: 打开多语言巡检工作台",
+  "glotgrid.auditWorkspace.title": "GlotGrid: 运行 6 项国际化发布门禁",
+  "glotgrid.rateExtension.title": "GlotGrid: 五星好评鼓励 ⭐",
+  "walkthrough.title": "30 秒上手 GlotGrid 多语言矩阵与 6 项发布门禁",
+  "walkthrough.description": "本机解析 7 种国际化格式，自动扫描硬编码 UI 文案、拦截占位符破坏与超长溢出，并按 <1,500 Token 术语锁定批安全回写。",
+  "walkthrough.stepAudit.title": "1. 一键运行 6 项发布门禁与硬编码扫描",
+  "walkthrough.stepAudit.description": "执行巡检即可输出 0-100 质量评分，精准定位缺漏 Key、孤儿 Key、占位符不一致、长度超限、术语锁违规与原文指纹过期。",
+  "walkthrough.stepAudit.media": "walkthroughs/step-audit.zh-cn.md",
+  "walkthrough.stepBatch.title": "2. 生成 <1,500 Token 术语锁定批量翻译",
+  "walkthrough.stepBatch.description": "一键生成紧凑的 <glotgrid_batch> 上下文块，自动附带占位符与品牌词锁定约束，任何 AI 均可零误差协同翻译并校验回写。",
+  "walkthrough.stepBatch.media": "walkthroughs/step-batch.zh-cn.md",
+  "walkthrough.stepStudio.title": "3. 在多语言热力图与并行矩阵中直编校验",
+  "walkthrough.stepStudio.description": "打开 GlotGrid 工作台，查看各语言覆盖率热力图、按门禁筛选缺陷，并列编辑翻译后先校验再安全写回文件。\n[打开 GlotGrid 工作台](command:glotgrid.openStudio)",
+  "walkthrough.stepStudio.media": "walkthroughs/step-studio.zh-cn.md"
+}

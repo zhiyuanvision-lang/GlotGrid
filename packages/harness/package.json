@@ -1,0 +1,82 @@
+{
+  "name": "dsh-glotgrid",
+  "version": "0.1.0",
+  "description": "Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex & VS Code. Audit JSON, YAML, ARB, XCStrings & XML in <1,500-token glossary-locked batches.",
+  "homepage": "https://zhiyuanv.com/glotgrid.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhiyuanvision-lang/GlotGrid.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "i18n",
+    "locale",
+    "i18n-ally",
+    "lokalise",
+    "crowdin",
+    "localization",
+    "translation",
+    "l10n",
+    "intl",
+    "arb",
+    "xcstrings",
+    "strings.xml",
+    "yaml",
+    "json",
+    "hardcoded-strings",
+    "glossary",
+    "cursor",
+    "claude",
+    "claude code",
+    "codex",
+    "copilot",
+    "deepseek",
+    "mcp",
+    "国际化",
+    "多语言",
+    "漏翻检查",
+    "硬编码扫描",
+    "glotgrid"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "web",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

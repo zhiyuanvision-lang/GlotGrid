@@ -1,0 +1,18 @@
+{
+  "displayName": "i18n Ally Matrix & Locale Sync · GlotGrid",
+  "description": "Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex & VS Code. Audit JSON, YAML, ARB, XCStrings & XML in <1,500-token glossary-locked batches.",
+  "glotgrid.openStudio.title": "GlotGrid: Open Localization Studio",
+  "glotgrid.auditWorkspace.title": "GlotGrid: Run 6-Gate i18n Audit",
+  "glotgrid.rateExtension.title": "GlotGrid: Rate 5 Stars ⭐",
+  "walkthrough.title": "Ship Zero-Bug i18n Releases with GlotGrid in 30s",
+  "walkthrough.description": "Audit 7 localization formats across 6 deterministic release gates, scan hardcoded UI text, and sync translations in <1,500-token glossary-locked batches.",
+  "walkthrough.stepAudit.title": "1. Run the 6-Gate Release Audit & Hardcoded Scanner",
+  "walkthrough.stepAudit.description": "Ask your agent or run GlotGrid Audit to score your workspace 0-100 across missing keys, orphans, placeholders, length budgets, glossary locks, and stale hashes.",
+  "walkthrough.stepAudit.media": "walkthroughs/step-audit.en.md",
+  "walkthrough.stepBatch.title": "2. Sync Missing Locales in <1,500-Token Glossary Batches",
+  "walkthrough.stepBatch.description": "Generate compact <glotgrid_batch> chunks with placeholder and brand locks so any coding agent translates safely without corrupting format tokens.",
+  "walkthrough.stepBatch.media": "walkthroughs/step-batch.en.md",
+  "walkthrough.stepStudio.title": "3. Edit Side-by-Side in the GlotGrid Localization Studio",
+  "walkthrough.stepStudio.description": "Inspect the locale coverage heatmap, filter findings by gate, edit translations side-by-side, and validate before writing back.\n[Open GlotGrid Studio](command:glotgrid.openStudio)",
+  "walkthrough.stepStudio.media": "walkthroughs/step-studio.en.md"
+}

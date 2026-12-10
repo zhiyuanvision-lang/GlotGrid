@@ -1,0 +1,58 @@
+{
+  "name": "glotgrid-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "glotgrid",
+      "source": "./packages/claude-plugin",
+      "description": "Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex & VS Code. Audit JSON, YAML, ARB, XCStrings & XML in <1,500-token glossary-locked batches.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "development",
+      "homepage": "https://zhiyuanv.com/glotgrid.html",
+      "repository": "https://github.com/zhiyuanvision-lang/GlotGrid",
+      "keywords": [
+        "i18n",
+        "locale",
+        "i18n-ally",
+        "lokalise",
+        "crowdin",
+        "localization",
+        "translation",
+        "l10n",
+        "intl",
+        "arb",
+        "xcstrings",
+        "strings.xml",
+        "yaml",
+        "json",
+        "hardcoded-strings",
+        "glossary",
+        "cursor",
+        "claude",
+        "claude code",
+        "codex",
+        "copilot",
+        "deepseek",
+        "mcp",
+        "国际化",
+        "多语言",
+        "漏翻检查",
+        "硬编码扫描",
+        "glotgrid"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "description": "Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex & VS Code. Audit JSON, YAML, ARB, XCStrings & XML in <1,500-token glossary-locked batches."
+  }
+}

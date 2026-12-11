@@ -8766,19 +8766,33 @@ function applyPromoEvent(state, id, event, form, now, app) {
 // ../../packages/kit-core/dist/products.generated.js
 var GENERATED_PRODUCTS = [
   { id: "archlens", name: "ArchLens", homeDir: ".archlens" },
-  { id: "bothpage", name: "BothPage", homeDir: ".bothpage" },
+  { id: "bidmatch", name: "BidMatch", homeDir: ".bidmatch" },
+  { id: "bothpage", name: "NoteButler", homeDir: ".bothpage" },
+  { id: "citeproof", name: "CiteProof", homeDir: ".citeproof" },
   { id: "claimdiff", name: "ClaimDiff", homeDir: ".claimdiff" },
+  { id: "cvtailor", name: "CVTailor", homeDir: ".cvtailor" },
   { id: "domcraft", name: "DomCraft", homeDir: ".domcraft" },
+  { id: "exampress", name: "ExamPress", homeDir: ".exampress" },
   { id: "glotgrid", name: "GlotGrid", homeDir: ".glotgrid" },
+  { id: "gradenote", name: "GradeNote", homeDir: ".gradenote" },
   { id: "inkmap", name: "Inkmap", homeDir: ".inkmap" },
+  { id: "invosift", name: "InvoSift", homeDir: ".invosift" },
   { id: "keepfix", name: "KeepFix", homeDir: ".keepfix" },
   { id: "pactpulse", name: "PactPulse", homeDir: ".pactpulse" },
+  { id: "payslice", name: "PaySlice", homeDir: ".payslice" },
+  { id: "plaintone", name: "PlainTone", homeDir: ".plaintone" },
   { id: "planvas", name: "Planvas", homeDir: ".planvas" },
   { id: "proofstage", name: "ProofStage", homeDir: ".proofstage" },
+  { id: "redmast", name: "RedMast", homeDir: ".redmast" },
   { id: "schemadock", name: "SchemaDock", homeDir: ".schemadock" },
+  { id: "scorelens", name: "ScoreLens", homeDir: ".scorelens" },
   { id: "sheetforge", name: "SheetForge", homeDir: ".sheetforge" },
   { id: "shipshield", name: "ShipShield", homeDir: ".shipshield" },
+  { id: "thesisfit", name: "ThesisFit", homeDir: ".thesisfit" },
+  { id: "tokenlid", name: "TokenLid", homeDir: ".tokenlid" },
+  { id: "undovault", name: "UndoVault", homeDir: ".undovault" },
   { id: "warmpass", name: "WarmPass", homeDir: ".warmpass" },
+  { id: "welayout", name: "WeLayout", homeDir: ".welayout" },
   { id: "wiredag", name: "WireDag", homeDir: ".wiredag" }
 ];
 
@@ -10928,7 +10942,7 @@ var import_node_path14 = require("node:path");
 // package.json
 var package_default = {
   name: "glotgrid",
-  version: "0.1.0",
+  version: "0.1.1",
   private: true,
   type: "module",
   description: "Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity.",
@@ -10940,13 +10954,13 @@ var package_default = {
     typecheck: "tsc --noEmit",
     test: "npm run build && node --test test/*.test.ts",
     "test:platform": "node ../../packages/kit-test/bin/yunfan-test.mjs",
-    check: "node /tmp/yunfan-release-run/prebuild-gate.mjs check",
-    "check:claude": "node /tmp/yunfan-release-run/prebuild-gate.mjs check:claude",
+    check: "npm run typecheck && npm test && yunfan-release manifests --check && yunfan-release parity",
+    "check:claude": "yunfan-release check-claude-plugin",
     "verify:release": "yunfan-release verify",
     "test:kit": "npm run check",
     serve: "node dist/bin/glotgrid.cjs serve",
     "record:gifs": "node scripts/record-demo-gifs.mjs",
-    "package:release": "node /tmp/yunfan-release-run/prebuild-gate.mjs package:release",
+    "package:release": "node scripts/package-release.mjs",
     bump: "yunfan-release bump",
     "package:directories": "yunfan-release package-directories",
     "upload:directories": "yunfan-release upload-directories"
@@ -11124,7 +11138,7 @@ function renderDshSkillMarkdown(nodeCommand, installedProgram) {
     "description: Audit multi-format i18n locale matrices, scan UI source for hardcoded strings, prepare <1,500-token glossary-locked translation batches, and validate round-trip locale writeback in DeepSeek Harness.",
     "---",
     "",
-    "# i18n Ally Matrix & Locale Sync \xB7 GlotGrid Skill (DeepSeek Harness)",
+    "# i18n Missing Keys & Locale Sync \xB7 GlotGrid Skill (DeepSeek Harness)",
     "",
     "1. **Audit Release Gates (`audit`)**:",
     `   - Run \`${cli} audit --workspace "<current workspace root>" --json\` to evaluate all 6 release gates (\`MISSING_KEY\`, \`ORPHAN_KEY\`, \`PLACEHOLDER_MISMATCH\`, \`LENGTH_BUDGET_OVERFLOW\`, \`GLOSSARY_VIOLATION\`, \`STALE_TRANSLATION\`) and get a 0-100 score.`,
@@ -41188,6 +41202,7 @@ var UI_ATTRS = ["title", "placeholder", "aria-label", "alt"];
 var URL_OR_PATH_RE = /^(?:https?:\/\/|mailto:|tel:|data:|\/api\/|\.\/|\.\.\/|#[0-9a-f]{3,8}$)/i;
 var PURE_SYMBOL_RE = /^[\s\d.,:;!?@#$%^&*()_+\-=[\]{}|\\/<>~`"'“”‘’—–·•…©®™°%]+$/;
 var CSS_UTILITY_RE = /^(?:[a-z-]+:\S+|\S+\/\d+|(?:flex|grid|block|inline|hidden|relative|absolute|fixed|sticky|items-\S+|justify-\S+|gap-\S+|p[xytrbl]?-\S+|m[xytrbl]?-\S+|w-\S+|h-\S+|min-\S+|max-\S+|text-\S+|font-\S+|bg-\S+|border\S*|rounded\S*|shadow\S*|hover:\S+|focus:\S+|dark:\S+|sm:\S+|md:\S+|lg:\S+)(\s+(?:flex|grid|block|inline|hidden|relative|absolute|fixed|sticky|items-\S+|justify-\S+|gap-\S+|p[xytrbl]?-\S+|m[xytrbl]?-\S+|w-\S+|h-\S+|min-\S+|max-\S+|text-\S+|font-\S+|bg-\S+|border\S*|rounded\S*|shadow\S*|hover:\S+|focus:\S+|dark:\S+|sm:\S+|md:\S+|lg:\S+))*)$/;
+var TYPE_ARGS_RE = /[\w$]<\s*(?:[A-Z][\w$]*|string|number|boolean|unknown|any|void|never|object|typeof|keyof)\b[^<>]*>+$/;
 var CODE_EXPR_RE = /^(?:[a-z_][a-zA-Z0-9_]*\([^)]*\)|[a-z_][a-zA-Z0-9_.]*)$/;
 function isUiCopyCandidate(raw) {
   const text3 = raw.replace(/\s+/g, " ").trim();
@@ -41225,7 +41240,7 @@ function lineColAt(source, index) {
 function maskNonUiRegions(source, ext) {
   let masked = source;
   const blank = (segment) => segment.replace(/[^\n]/g, " ");
-  masked = masked.replace(/^[\t ]*(?:import|export)\b[^\n;]*;?/gm, blank);
+  masked = masked.replace(/^[\t ]*(?:import|(?:export\s+)?(?:declare\s+)?(?:type|interface))\b[^\n;]*;?/gm, blank);
   masked = masked.replace(/\bconsole\.(?:log|warn|error|info|debug|trace)\s*\([^;\n)]*(?:\([^)]*\)[^;\n)]*)*\)/g, blank);
   if (ext === ".html" || ext === ".vue") {
     masked = masked.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, blank);
@@ -41267,12 +41282,14 @@ function scanSourceForHardcoded(filePath, rawContent) {
       snippet: match[0].trim()
     });
   }
-  const textPattern = />([^<>\n{}]+(?:\n[ \t]*[^<>\n{}]+)*)</g;
+  const textPattern = />([^<>\n{}]+(?:\n[^<>\n{}]+)*)</g;
   for (const match of masked.matchAll(textPattern)) {
     const rawText = match[1] ?? "";
     const text3 = rawText.replace(/\s+/g, " ").trim();
     if (!isUiCopyCandidate(text3)) continue;
     const idx = (match.index ?? 0) + 1;
+    if (masked[idx - 2] === "=" || text3.startsWith("=")) continue;
+    if (TYPE_ARGS_RE.test(masked.slice(Math.max(0, idx - 120), idx))) continue;
     const beforeTag = masked.slice(Math.max(0, (match.index ?? 0) - 40), match.index ?? 0);
     if (ext === ".ts" && !/innerHTML|html`/i.test(beforeTag)) continue;
     if (/^[A-Za-z0-9_]+\s*<\s*$/.test(beforeTag.slice(-20)) && !/<\s*[a-zA-Z][a-zA-Z0-9.-]*\b[^>]*>$/.test(beforeTag)) {
@@ -41873,6 +41890,21 @@ var TrialExpired = class extends Error {
   }
 };
 var TRIAL_ENDED_MCP = "The GlotGrid trial has ended. Tell the user that, and stop. Do not work around it.";
+var GlotGridInputError = class extends Error {
+  code;
+  detail;
+  constructor(code, detail) {
+    super(
+      code === "workspaceNotFound" ? `Workspace directory not found (\u76EE\u5F55\u4E0D\u5B58\u5728): ${detail}` : code === "noLocaleFiles" ? `No locale files found (\u6CA1\u6709\u627E\u5230\u8BED\u8A00\u6587\u4EF6) in ${detail}, so there is no score or PASS/FAIL verdict.` : `Base locale "${detail}" has no keys (\u57FA\u51C6\u8BED\u8A00\u6CA1\u6709\u4EFB\u4F55\u8BCD\u6761), so there is no score or PASS/FAIL verdict.`
+    );
+    this.name = "GlotGridInputError";
+    this.code = code;
+    this.detail = detail;
+  }
+};
+function requireDirectory(dir) {
+  if (!(0, import_node_fs16.existsSync)(dir) || !(0, import_node_fs16.statSync)(dir).isDirectory()) throw new GlotGridInputError("workspaceNotFound", dir);
+}
 function resolveBundle(input2) {
   let bundle;
   if (input2.bundle) {
@@ -41882,7 +41914,9 @@ function resolveBundle(input2) {
       ...input2.glossary && { glossary: [...input2.bundle.glossary ?? [], ...input2.glossary] }
     };
   } else if (input2.workspaceDir) {
+    requireDirectory(input2.workspaceDir);
     bundle = loadWorkspaceLocales(input2.workspaceDir, { baseLocale: input2.baseLocale, files: input2.files });
+    if (!bundle.files?.length) throw new GlotGridInputError("noLocaleFiles", input2.workspaceDir);
     if (input2.scanCodeForOrphans) {
       const uiFiles = [];
       const walk = (dir) => {
@@ -41904,6 +41938,9 @@ function resolveBundle(input2) {
     if (input2.glossary) bundle = { ...bundle, glossary: [...bundle.glossary ?? [], ...input2.glossary] };
   } else {
     bundle = DEMO_BUNDLE.bundle;
+  }
+  if (Object.keys(bundle.locales[bundle.baseLocale] ?? {}).length === 0) {
+    throw new GlotGridInputError("noBaseKeys", bundle.baseLocale);
   }
   return bundle;
 }
@@ -41928,6 +41965,7 @@ function createGlotGrid(account, host) {
     },
     async scanHardcoded(request = {}) {
       await ensure();
+      if (request.workspaceDir && !request.files?.length) requireDirectory(request.workspaceDir);
       const files = request.files ?? (request.workspaceDir ? void 0 : DEMO_BUNDLE.sourceFiles);
       const result = scanHardcodedStrings({
         ...request.workspaceDir && { workspaceDir: request.workspaceDir },
@@ -42320,6 +42358,9 @@ async function startServer(options) {
       }
       sendJson(res, 404, { error: "not found" });
     } catch (error62) {
+      if (error62 instanceof GlotGridInputError && !res.headersSent) {
+        return sendJson(res, 400, { error: error62.message, code: error62.code, detail: error62.detail });
+      }
       if (!res.headersSent) sendJson(res, 500, { error: error62 instanceof Error ? error62.message : String(error62) });
       else res.end();
     }
@@ -42342,16 +42383,16 @@ async function startServer(options) {
 }
 
 // src/cli.ts
-var HELP = `${PRODUCT.name} ${PRODUCT.version} \u2014 i18n Ally Matrix & Locale Sync
+var HELP = `${PRODUCT.name} ${PRODUCT.version} \u2014 i18n Missing Keys & Locale Sync
 
 Usage: ${PRODUCT.slug} <command>
 
   mcp                                   run as an MCP server on stdio
   serve [--port N] [--open]             start the local Studio UI and print its URL
-  audit [--workspace path] [--json]     audit locale files across 6 release gates
+  audit [--workspace path] [--json]     audit locale files across 6 release gates (exit 1 on FAIL)
   scan [--workspace path] [--json]      scan UI source for hardcoded UI strings
   batch [--workspace path] [--json]     prepare <1,500-token glossary-locked batches
-  apply --file <json> [--workspace p]   validate & apply translations to locale files
+  apply --file <json> [--workspace p]   validate & apply translations (exit 1 if any is rejected)
   install [--hosts a,b]                 install into hosts on this machine (${HOST_IDS2.join(", ")})
   uninstall [--hosts a,b]               remove from hosts
   version | --version                   print version
@@ -42480,7 +42521,7 @@ async function runCli(argv = process.argv.slice(2)) {
 `);
         }
       }
-      return 0;
+      return report.passed ? 0 : 1;
     }
     if (cmd === "scan" || cmd === "scan-hardcoded") {
       const report = await service.scanHardcoded({ workspaceDir });
@@ -42532,7 +42573,7 @@ async function runCli(argv = process.argv.slice(2)) {
         process.stdout.write(`Applied ${result.applied.length}, rejected ${result.rejected.length}. Score: ${result.report.score}/100
 `);
       }
-      return 0;
+      return result.rejected.length === 0 ? 0 : 1;
     }
     process.stderr.write(`Unknown command: ${cmd}
 

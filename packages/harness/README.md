@@ -1,4 +1,4 @@
-# i18n Ally Matrix & Locale Sync · GlotGrid (`dsh-glotgrid`)
+# i18n Missing Keys & Locale Sync · GlotGrid (`dsh-glotgrid`)
 
 Local-first i18n ally matrix, hardcoded UI string scanner & 6-gate locale sync for DeepSeek Harness (`dsh`).
 

@@ -1,4 +1,4 @@
-# i18n Ally Matrix & Locale Sync · GlotGrid
+# i18n Missing Keys & Locale Sync · GlotGrid
 
 Full local plugin package for Claude Code (including bundled `bin/glotgrid.cjs` and `.mcp.json`).
 

@@ -1,6 +1,6 @@
 {
-  "displayName": "多语言国际化矩阵与漏翻巡检 · GlotGrid",
-  "description": "100% 本机多语言国际化矩阵与漏翻巡检工具：支持 JSON、YAML、ARB、XCStrings、XML 多格式解析、硬编码扫描、6 项发布门禁与术语锁定批同步，零云端成本。",
+  "displayName": "国际化漏翻检查与硬编码扫描 · GlotGrid",
+  "description": "国际化漏翻检查与硬编码扫描：在本机检查 i18n 多语言语言包的漏翻、占位符和复数错误，扫描 React、Vue 代码里的硬编码中英文，支持 JSON、YAML、ARB 等 7 种格式，按术语表分批交给 AI 补翻。",
   "glotgrid.openStudio.title": "GlotGrid: 打开多语言巡检工作台",
   "glotgrid.auditWorkspace.title": "GlotGrid: 运行 6 项国际化发布门禁",
   "glotgrid.rateExtension.title": "GlotGrid: 五星好评鼓励 ⭐",

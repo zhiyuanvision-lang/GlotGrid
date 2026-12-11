@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-12-11)
+
+- New store title "i18n Missing Keys & Locale Sync · GlotGrid", with a description and search keywords picked by what people type in each store.
+- Refreshed demo GIFs and social preview.
+- A missing directory no longer passes with 100, `audit` exits 1 when it fails, one-line exported components are scanned, and the hard-coded string scanner no longer hangs on long lines.
+
 ## 0.1.0 (2026-12-09)
 
 - Initial release of **i18n Ally Matrix & Locale Sync · GlotGrid** across VS Code, Open VSX, Cursor, Claude Code, Codex, Antigravity, DeepSeek Harness (`dsh-glotgrid`), and npm (`glotgrid-mcp`).

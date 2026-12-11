@@ -1,6 +1,6 @@
-# i18n Ally Matrix & Locale Sync · GlotGrid
+# i18n Missing Keys & Locale Sync · GlotGrid
 
-**Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex & VS Code. Audit JSON, YAML, ARB, XCStrings & XML in `<1,500`-token glossary-locked batches.**
+**i18n missing keys and locale sync: find missing translations, broken placeholders and hardcoded strings in JSON, YAML, Flutter ARB, .xcstrings and strings.xml, then let your AI agent translate gaps in batches. Local, in VS Code and Cursor.**
 
 ## Features
 

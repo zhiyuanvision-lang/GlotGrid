@@ -3,7 +3,7 @@ name: glotgrid
 description: Audit multi-format i18n locale matrices across 6 release gates, scan TSX/JSX/Vue/HTML UI source for hardcoded strings, prepare <1,500-token glossary-locked translation batches, and validate round-trip locale writeback.
 ---
 
-# i18n Ally Matrix & Locale Sync · GlotGrid
+# i18n Missing Keys & Locale Sync · GlotGrid
 
 GlotGrid enforces deterministic localization quality across **JSON**, **YAML**, **VS Code `package.nls*.json`**, **DeepSeek Harness `locale/*.json`**, **Flutter `.arb`**, **Apple `.xcstrings`**, and **Android `strings.xml`**.
 

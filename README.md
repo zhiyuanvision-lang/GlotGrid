@@ -1,5 +1,7 @@
 # i18n Ally Matrix & Locale Sync · GlotGrid
 
+[![zhiyuanvision-lang/GlotGrid MCP server](https://glama.ai/mcp/servers/zhiyuanvision-lang/GlotGrid/badges/score.svg)](https://glama.ai/mcp/servers/zhiyuanvision-lang/GlotGrid)
+
 > **Local-first i18n ally matrix, hardcoded UI string scanner & 6-gate locale sync for Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity — audit 7 localization formats and sync missing keys in `<1,500`-token glossary-locked batches with zero cloud LLM cost.**
 
 ![GlotGrid Demo](assets/demo-glotgrid-en.gif)
